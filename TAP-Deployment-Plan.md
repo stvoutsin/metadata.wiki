@@ -4,7 +4,9 @@ The following contains information on the WFAU TAP Services expected to be deplo
 
 
 # OSA
-## Target Date: (Already Deployed)
+
+Target Date: (Already Deployed)
+
 ## Databases
 
 * ATLASDR1
