@@ -26,7 +26,9 @@ The following contains information on the WFAU TAP Services expected to be deplo
 * SDSSDR9
 
 # VSA
-## Target Date: ?
+
+Target Date: (02/10/2019)
+
 ## Databases
 
 * VVVDR1
@@ -75,7 +77,9 @@ The following contains information on the WFAU TAP Services expected to be deplo
 
 
 # WSA
-## Target Date: ?
+
+Target Date: (02/10/2019)
+
 ## Databases
 
 * UKIDSSDR1PLUS
@@ -88,6 +92,7 @@ The following contains information on the WFAU TAP Services expected to be deplo
 * UKIDSSDR8PLUS
 * UKIDSSDR9PLUS
 * UKIDSSDR10PLUS
+* UKIDSSDR11PLUS
 * SDSSDR1
 * SDSSDR3
 * SDSSDR5
@@ -109,7 +114,9 @@ The following contains information on the WFAU TAP Services expected to be deplo
 
 
 # SSA
-## Target Date: ?
+
+Target Date: (02/10/2019)
+
 ## Databases
 
 * SSA
