@@ -5,7 +5,7 @@ The following contains information on the WFAU TAP Services expected to be deplo
 
 # OSA
 
-Target Date: (Already Deployed)
+Target Date: (Deployed)
 
 ## Databases
 
@@ -29,14 +29,13 @@ Target Date: (Already Deployed)
 
 # VSA
 
-Target Date: (02/10/2019)
+Target Date: (Deployed)
 
 ## Databases
 
 * VVVDR1
 * VVVDR2
 * VVVDR4
-* VVVDR5
 * VHSDR1
 * VHSDR2
 * VHSDR3
@@ -80,7 +79,7 @@ Target Date: (02/10/2019)
 
 # WSA
 
-Target Date: (02/10/2019)
+Target Date: (Deployed)
 
 ## Databases
 
@@ -117,7 +116,7 @@ Target Date: (02/10/2019)
 
 # SSA
 
-Target Date: (02/10/2019)
+Target Date: (Deployed)
 
 ## Databases
 
